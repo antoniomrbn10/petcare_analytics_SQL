@@ -142,7 +142,7 @@ CREATE TABLE dim_salud (
 -- ============================================================
 
 CREATE TABLE fact_mascotas (
-    mascota_id      INT AUTO_INCREMENT PRIMARY KEY, -- Cambiado SERIAL por INT AUTO_INCREMENT
+    mascota_id      INT AUTO_INCREMENT PRIMARY KEY, 
     nombre          VARCHAR(100) NOT NULL,
     especie         VARCHAR(10)  NOT NULL CHECK (especie IN ('perro', 'gato')),
     raza            VARCHAR(100) NOT NULL,
@@ -212,8 +212,8 @@ SELECT
     fm.peso_kg,
     fm.fecha_adopcion,
     fm.es_rescate,
-    CONCAT(dd.nombre, ' ', dd.apellido) AS dueño,      -- Cambiado || por CONCAT() manteniendo la ñ
-    dd.edad                             AS edad_dueño, -- Manteniendo la ñ
+    CONCAT(dd.nombre, ' ', dd.apellido) AS dueño,      
+    dd.edad                             AS edad_dueño,
     dd.tipo_vivienda,
     dd.tiene_jardin,
     dd.horas_en_casa,
