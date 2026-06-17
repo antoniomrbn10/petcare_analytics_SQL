@@ -114,7 +114,7 @@ Determinar cuánto cuesta de media mantener un perro frente a un gaton para ayud
 ### Q2. ¿Quiénes son los dueños que más gastan y cuánto gastan?
 Determinar mediante un ranking los dueños de mascotas que gastan más dinero en ellas.
 
-### Q3. ¿Quérazas generan el mayor valor para el negocio?
+### Q3. ¿Qué razas generan el mayor valor para el negocio?
 Identificar las razas con mayor coste para el diseño de campañas de fidelización o upselling.
 
 ### Q4. ¿Influye el nivel socioeconómico en el cuidado de la mascota?
@@ -122,7 +122,7 @@ Analizar si el tramo de ingresos del dueño afecta directamente al gasto en serv
 
 ---
 
-## 8. Hallazgos principales
+## 7. Hallazgos principales
 
 ### Hallazgo 1: Los perros generan un gasto mensual significativamente mayor que los gatos
 
@@ -149,7 +149,7 @@ El grupo de ingresos bajos (<25k) gastan una media al mes de 85 euros en sus mas
 EL grupo de ingresos medio-alto(45k-65k) gastan una media de 43 euros al mes.
 
 --- 
-## 9. Técnicas SQL utilizadas
+## 8. Técnicas SQL utilizadas
 
 
 | Técnica                                                          | Dónde                       |
@@ -173,7 +173,7 @@ EL grupo de ingresos medio-alto(45k-65k) gastan una media de 43 euros al mes.
 
 ---
 
-## 10. Cómo ejecutar el proyecto
+## 9. Cómo ejecutar el proyecto
 
 ### Requisitos
 
@@ -195,7 +195,7 @@ CREATE DATABASE Mascotas_DB;
 
 ---
 
-## 11. Alcance y limitaciones
+## 10. Alcance y limitaciones
 
 **Dentro del alcance:**
 
