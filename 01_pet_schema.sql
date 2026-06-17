@@ -239,7 +239,6 @@ SELECT
     dsa.medicacion_regular,
     dsa.enfermedad_cronica
 FROM fact_mascotas fm
--- Joins manteniendo tus eñes originales en las tablas y llaves
 JOIN dim_dueños     dd  ON fm.dueño_id     = dd.dueño_id 
 JOIN dim_ubicacion  du  ON fm.ubicacion_id = du.ubicacion_id
 JOIN dim_estilo_vida dev ON fm.estilo_id    = dev.estilo_id
