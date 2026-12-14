@@ -38,6 +38,7 @@ petcare_analytics/
   02_data.sql         → carga de datos con INSERT y operaciones DML
   03_eda.sql          → limpieza, EDA y consultas analíticas de negocio
   README.md           → este documento
+  DiagramaEER.pdf
 ```
 
 ---
